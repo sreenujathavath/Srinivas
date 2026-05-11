@@ -1,0 +1,246 @@
+export const DIET_PLANS = [
+  {
+    id: 'dp1',
+    name: 'Gut Repair & Reset',
+    icon: '🌿',
+    duration: '4 Weeks',
+    goal: 'Heal leaky gut, reduce inflammation, restore microbiome diversity',
+    color: '#2D6A4F',
+    gradient: ['#D8F3DC', '#B7E4C7'],
+    difficulty: 'Moderate',
+    tissueValues: {
+      'Intestinal Epithelium (Gut Lining)': {
+        value: 96,
+        nutrients: ['L-Glutamine (10g/day)', 'Zinc (15mg)', 'Vitamin A (900mcg)', 'Collagen peptides'],
+        description: 'Rebuilds tight junctions and reduces intestinal permeability',
+      },
+      'Colonic Mucosa': {
+        value: 94,
+        nutrients: ['Butyrate (from resistant starch)', 'Short-chain fatty acids', 'Beta-glucan fibre'],
+        description: 'Thickens the protective mucus layer lining the colon',
+      },
+      'Liver Tissue': {
+        value: 82,
+        nutrients: ['Silymarin (milk thistle)', 'B vitamins', 'Sulforaphane (broccoli)', 'Choline'],
+        description: 'Supports hepatic detoxification and bile acid production',
+      },
+      'Immune Tissue (GALT)': {
+        value: 91,
+        nutrients: ['Vitamin D (2000IU)', 'Quercetin', 'Probiotics (50bn CFU)', 'Zinc'],
+        description: 'Gut-associated lymphoid tissue — 70% of immune system lives here',
+      },
+      'Smooth Muscle (Gut Wall)': {
+        value: 78,
+        nutrients: ['Magnesium (350mg)', 'Ginger extract', 'Peppermint oil', 'B6 vitamin'],
+        description: 'Controls peristalsis and prevents spasm, bloating, and IBS symptoms',
+      },
+    },
+    weeklyPlan: [
+      {
+        week: 'Week 1 – Elimination',
+        focus: 'Remove triggers: gluten, dairy, alcohol, refined sugar, processed foods',
+        meals: ['Bone broth with turmeric', 'Steamed vegetables + wild rice', 'Baked salmon + greens', 'Kefir + banana smoothie'],
+        supplements: ['L-Glutamine', 'Probiotic (50bn CFU)', 'Zinc 15mg'],
+      },
+      {
+        week: 'Week 2 – Seed',
+        focus: 'Introduce fermented foods daily to seed the microbiome',
+        meals: ['Miso soup + soft tofu', 'Kimchi rice bowl', 'Sauerkraut + grilled chicken', 'Live yogurt + berries + flaxseed'],
+        supplements: ['Continue Week 1', 'Add Vitamin D 2000IU', 'Add magnesium glycinate'],
+      },
+      {
+        week: 'Week 3 – Feed',
+        focus: 'High-prebiotic foods to grow the new bacterial colonies',
+        meals: ['Oat porridge + Jerusalem artichoke', 'Lentil soup + sourdough', 'Asparagus + salmon + quinoa', 'Homemade protein bar'],
+        supplements: ['Continue all', 'Add fish oil omega-3'],
+      },
+      {
+        week: 'Week 4 – Sustain',
+        focus: 'Establish long-term dietary habits and expand food variety',
+        meals: ['Varied whole-food breakfasts', 'Diverse legume-based lunches', 'Protein + vegetables dinners', 'Whole food snacks only'],
+        supplements: ['Maintain probiotic', 'Reduce L-Glutamine to 5g'],
+      },
+    ],
+    dailyTargets: { calories: 1800, protein: 95, carbs: 210, fat: 65, fibre: 35, water: 2.5 },
+  },
+  {
+    id: 'dp2',
+    name: 'Muscle & Gut Balance',
+    icon: '💪',
+    duration: '8 Weeks',
+    goal: 'Build lean muscle while maintaining a healthy, diverse gut microbiome',
+    color: '#1565C0',
+    gradient: ['#E3F2FD', '#BBDEFB'],
+    difficulty: 'Active',
+    tissueValues: {
+      'Skeletal Muscle Tissue': {
+        value: 93,
+        nutrients: ['Protein (1.8g/kg)', 'Leucine (3g per meal)', 'Creatine (5g/day)', 'HMB'],
+        description: 'Drives muscle protein synthesis and maintains positive nitrogen balance',
+      },
+      'Connective Tissue (Tendons/Fascia)': {
+        value: 82,
+        nutrients: ['Collagen + Vitamin C', 'Silica', 'Copper', 'Lysine'],
+        description: 'Strengthens tendons, ligaments, and gut-wall connective matrix',
+      },
+      'Intestinal Epithelium (Gut Lining)': {
+        value: 88,
+        nutrients: ['L-Glutamine (10g)', 'Digestive enzymes', 'Probiotics', 'Zinc'],
+        description: 'Heavy training increases gut permeability — this plan counteracts exercise-induced leaky gut',
+      },
+      'Cardiac Muscle': {
+        value: 85,
+        nutrients: ['CoQ10', 'Magnesium (400mg)', 'Omega-3 EPA/DHA', 'Potassium'],
+        description: 'Supports cardiovascular endurance and heart muscle recovery',
+      },
+      'Liver Tissue': {
+        value: 80,
+        nutrients: ['B vitamins complex', 'N-Acetyl Cysteine', 'Choline', 'Alpha lipoic acid'],
+        description: 'Metabolises protein waste products and supports anabolic hormone synthesis',
+      },
+    },
+    weeklyPlan: [
+      {
+        week: 'Week 1–2 – Protein Foundation',
+        focus: 'Establish high protein intake from whole sources, no protein powder until week 3',
+        meals: ['Eggs + oats + kefir', 'Chicken + sweet potato + kimchi', 'Salmon + quinoa + greens', 'Greek yogurt + walnuts + honey'],
+        supplements: ['Probiotics', 'Omega-3', 'Vitamin D', 'Magnesium'],
+      },
+      {
+        week: 'Week 3–4 – Volume & Fibre',
+        focus: 'Increase caloric volume with whole carbs and prebiotic-rich starches',
+        meals: ['Brown rice bowls', 'Legume + meat combinations', 'Starchy vegetables', 'Gut protein bars'],
+        supplements: ['Continue + add Creatine 5g', 'Add L-Glutamine 10g'],
+      },
+      {
+        week: 'Week 5–6 – Peak Performance',
+        focus: 'Nutrient timing: carbs around training, protein every 3–4 hours',
+        meals: ['Pre-workout oat bowls', 'Intra-workout banana + water', 'Post-workout: salmon + rice', 'Evening: cottage cheese + seeds'],
+        supplements: ['Full stack active'],
+      },
+      {
+        week: 'Week 7–8 – Consolidate',
+        focus: 'Reduce supplements, build habit of whole-food nutrition',
+        meals: ['Varied, seasonal whole foods', 'At least 1 fermented food per day', 'Diverse protein sources', 'Plenty of colourful vegetables'],
+        supplements: ['Maintain probiotics and omega-3 only'],
+      },
+    ],
+    dailyTargets: { calories: 2600, protein: 160, carbs: 310, fat: 80, fibre: 38, water: 3.5 },
+  },
+  {
+    id: 'dp3',
+    name: 'Weight Loss & Microbiome Diversity',
+    icon: '⚖️',
+    duration: '6 Weeks',
+    goal: 'Sustainable fat loss by reshaping the gut microbiome rather than crash dieting',
+    color: '#6A1B9A',
+    gradient: ['#F3E5F5', '#E1BEE7'],
+    difficulty: 'Gradual',
+    tissueValues: {
+      'Adipose Tissue (Fat)': {
+        value: 88,
+        nutrients: ['Fibre (40g/day)', 'Protein (1.4g/kg)', 'Green tea catechins', 'CLA'],
+        description: 'Gut bacteria diversity directly controls adipose tissue storage and metabolism',
+      },
+      'Intestinal Epithelium': {
+        value: 91,
+        nutrients: ['L-Glutamine', 'Zinc', 'Vitamin A', 'Short-chain fatty acids'],
+        description: 'Caloric restriction can impair gut barrier — these nutrients protect lining integrity',
+      },
+      'Thyroid Tissue': {
+        value: 76,
+        nutrients: ['Iodine (150mcg)', 'Selenium (55mcg)', 'Tyrosine', 'Zinc'],
+        description: 'Thyroid controls metabolic rate — gut dysbiosis directly suppresses thyroid function',
+      },
+      'Liver Tissue': {
+        value: 84,
+        nutrients: ['Choline', 'B12', 'Folate', 'Sulforaphane', 'ALA'],
+        description: 'Fat metabolism and detoxification — liver health is central to sustainable weight loss',
+      },
+      'Pancreatic Tissue': {
+        value: 83,
+        nutrients: ['Chromium', 'Magnesium', 'Berberine', 'Inositol'],
+        description: 'Insulin sensitivity — microbiome diversity improves pancreatic glucose response',
+      },
+    },
+    weeklyPlan: [
+      {
+        week: 'Week 1–2 – Crowd Out',
+        focus: 'Add gut-healthy foods to crowd out poor choices — no strict calorie cutting yet',
+        meals: ['Veggie-first breakfasts', 'Massive salads with protein', 'Vegetable soups + ferments', 'Low-sugar fruit + nuts'],
+        supplements: ['Multi-strain probiotic', 'Fibre supplement', 'Vitamin D'],
+      },
+      {
+        week: 'Week 3–4 – Moderate Deficit',
+        focus: '300–400 kcal deficit through portion control, never below 1400 kcal',
+        meals: ['Protein-anchored every meal', 'Legumes twice daily', 'Fermented food with every meal', 'Bone broth snacks'],
+        supplements: ['Continue + add Omega-3', 'Add Berberine 500mg'],
+      },
+      {
+        week: 'Week 5–6 – Metabolic Shift',
+        focus: 'Intermittent fasting window (14:10) to promote gut lining repair',
+        meals: ['Break fast with kefir + fibre', 'Two nutrient-dense meals', 'Early dinner', 'No food after 7pm'],
+        supplements: ['Maintain all', 'Add L-Glutamine on fasting days'],
+      },
+    ],
+    dailyTargets: { calories: 1600, protein: 110, carbs: 180, fat: 55, fibre: 42, water: 2.8 },
+  },
+  {
+    id: 'dp4',
+    name: 'Anti-Inflammatory Longevity',
+    icon: '🧬',
+    duration: '12 Weeks',
+    goal: 'Reduce systemic inflammation, promote healthy ageing, maximise organ function',
+    color: '#E65100',
+    gradient: ['#FBE9E7', '#FFCCBC'],
+    difficulty: 'Lifestyle',
+    tissueValues: {
+      'Intestinal Epithelium': {
+        value: 97,
+        nutrients: ['L-Glutamine', 'Zinc', 'Vitamin D', 'Curcumin', 'Collagen'],
+        description: 'The gut barrier is the first line against systemic inflammation',
+      },
+      'Neurological Tissue (Brain)': {
+        value: 89,
+        nutrients: ['DHA omega-3 (1g)', 'Phosphatidylserine', 'Lions Mane mushroom', 'Magnesium L-Threonate'],
+        description: 'Gut-brain axis: microbiome diversity directly protects cognitive function',
+      },
+      'Cardiovascular Tissue': {
+        value: 91,
+        nutrients: ['EPA/DHA (2g)', 'CoQ10 (200mg)', 'Resveratrol', 'Quercetin', 'Vitamin K2'],
+        description: 'Gut inflammation is a leading driver of arterial plaque formation',
+      },
+      'Joint Tissue': {
+        value: 84,
+        nutrients: ['Collagen type II', 'Boswellia', 'Glucosamine', 'Curcumin', 'Vitamin C'],
+        description: 'Systemic inflammation from gut dysbiosis accelerates cartilage breakdown',
+      },
+      'Skin Tissue': {
+        value: 86,
+        nutrients: ['Silica', 'Biotin', 'Vitamin C', 'Zinc', 'Collagen peptides'],
+        description: 'Gut-skin axis: 70% of skin inflammatory conditions originate in the gut',
+      },
+    },
+    weeklyPlan: [
+      {
+        week: 'Weeks 1–3 – Remove & Reduce',
+        focus: 'Eliminate the 7 gut-inflammatory foods: gluten, dairy, sugar, alcohol, seed oils, processed meat, artificial additives',
+        meals: ['Mediterranean-style whole foods', 'Wild fish 3x per week', 'Colourful vegetables every meal', 'Olive oil as primary fat'],
+        supplements: ['Omega-3 (2g EPA/DHA)', 'Curcumin + piperine', 'Probiotics', 'Vitamin D3 + K2'],
+      },
+      {
+        week: 'Weeks 4–6 – Add & Amplify',
+        focus: 'Introduce the 7 gut-healing foods: ferments, polyphenols, prebiotic fibre, bone broth, sprouts, seaweed, mushrooms',
+        meals: ['Kefir/yogurt daily', 'Bone broth 2x weekly', 'Seaweed salads', 'Medicinal mushroom teas'],
+        supplements: ['Continue + add Resveratrol 250mg', 'Add magnesium glycinate'],
+      },
+      {
+        week: 'Weeks 7–12 – Sustain',
+        focus: 'Full lifestyle integration — this becomes your permanent way of eating',
+        meals: ['Seasonal whole food rotation', '30+ plant foods per week', 'Fermented food daily', 'Polyphenol-rich berries and herbs'],
+        supplements: ['Maintain core stack long-term'],
+      },
+    ],
+    dailyTargets: { calories: 2000, protein: 120, carbs: 230, fat: 75, fibre: 45, water: 3.0 },
+  },
+];
